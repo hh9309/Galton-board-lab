@@ -1,0 +1,6 @@
+{
+  "name": "高尔顿顶板物理与统计智能实验室",
+  "description": "交互式高尔顿板 2D 物理与统计沙盒，融合伯努利试验、帕斯卡三角、二项与正态分布拟合、Python 代码验证及 AI 洞察分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
